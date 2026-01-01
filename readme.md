@@ -221,27 +221,17 @@ Ce TP a permis de maîtriser une architecture full-stack moderne.
 L'initialisation des données via CommandLineRunner a facilité les tests.  
 La séparation claire entre frontend et backend assure une maintenance plus simple.
 
-## Captures d'écran
-
-Voici les différents écrans et tests réalisés.  
-
 ## Captures d’écran
 
-Voici les différents écrans et tests réalisés.  
+Voici les différents écrans et tests réalisés.
 
-| a | b |
-|---|---|
-| ![a](screenshots/a.png) | ![b](screenshots/b.png) |
+<img src="screenshots/a.png" alt="a" width="600" style="border:2px solid #003366; margin-bottom:10px;">
+<img src="screenshots/b.png" alt="b" width="600" style="border:2px solid #003366; margin-bottom:10px;">
+<img src="screenshots/c.png" alt="c" width="600" style="border:2px solid #003366; margin-bottom:10px;">
+<img src="screenshots/d.png" alt="d" width="600" style="border:2px solid #003366; margin-bottom:10px;">
+<img src="screenshots/e.png" alt="e" width="600" style="border:2px solid #003366; margin-bottom:10px;">
+<img src="screenshots/f.png" alt="f" width="600" style="border:2px solid #003366; margin-bottom:10px;">
+<img src="screenshots/g.png" alt="g" width="600" style="border:2px solid #003366; margin-bottom:10px;">
+<img src="screenshots/h.png" alt="h" width="600" style="border:2px solid #003366; margin-bottom:10px;">
 
-| c | d |
-|---|---|
-| ![c](screenshots/c.png) | ![d](screenshots/d.png) |
-
-| e | f |
-|---|---|
-| ![e](screenshots/e.png) | ![f](screenshots/f.png) |
-
-| g | h |
-|---|---|
-| ![g](screenshots/g.png) | ![h](screenshots/h.png) |
 
